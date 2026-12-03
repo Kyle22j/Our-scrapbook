@@ -505,13 +505,11 @@ function revealPolaroids() {
 
     polaroids.forEach(function(polaroid, index)  {
 
-        polaroid.classList.remove("show-polaroid");
-
         setTimeout(function()  {
 
             polaroid.classList.add("show-polaroid");
 
-        }, 500 + (index * 300));
+        }, 200 + (index * 180)); //faster
 
     });
 
