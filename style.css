@@ -736,3 +736,51 @@ header p {
     opacity: 1 !important;
     transform: translateY(0) scale(1) !important;
 }
+
+/* ===== Floating Decorations ===== */
+.floating-decorations {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* so they don't block clicks */
+    z-index: 5;
+    overflow: hidden;
+}
+
+.floater {
+    position: absolute;
+    font-size: 18px;
+    color: #e07a5f;
+    opacity: 0.45;
+    animation: floatUp 18s linear infinite;
+}
+
+.floater:nth-child(1)  { left: 8%;  animation-delay: 0s;  font-size: 16px; }
+.floater:nth-child(2)  { left: 18%; animation-delay: 2s;  font-size: 14px; color: #f9a8d4; }
+.floater:nth-child(3)  { left: 28%; animation-delay: 4s;  font-size: 20px; }
+.floater:nth-child(4)  { left: 42%; animation-delay: 1s;  font-size: 15px; color: #c4b5fd; }
+.floater:nth-child(5)  { left: 55%; animation-delay: 3s;  font-size: 17px; }
+.floater:nth-child(6)  { left: 68%; animation-delay: 5s;  font-size: 14px; color: #f9a8d4; }
+.floater:nth-child(7)  { left: 78%; animation-delay: 2.5s; font-size: 19px; }
+.floater:nth-child(8)  { left: 88%; animation-delay: 6s;  font-size: 15px; color: #c4b5fd; }
+.floater:nth-child(9)  { left: 12%; animation-delay: 7s;  font-size: 16px; }
+.floater:nth-child(10) { left: 92%; animation-delay: 3.5s; font-size: 18px; }
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.45;
+    }
+    90% {
+        opacity: 0.4;
+    }
+    100% {
+        transform: translateY(-20vh) rotate(360deg);
+        opacity: 0;
+    }
+}
