@@ -705,3 +705,34 @@ header p {
     z-index: 9999;
     background: #fff0eb;
 }
+
+/* Better Polaroid Entrance */
+.polaroid {
+    opacity: 0;
+    transform: translateY(60px) scale(0.85) rotate(0deg);
+    transition: all 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.polaroid.show-polaroid {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Different starting rotations for more natural feel */
+.polaroid.p1 { transform: translateY(80px) rotate(-8deg) scale(0.8); }
+.polaroid.p2 { transform: translateY(70px) rotate(6deg) scale(0.85); }
+.polaroid.p3 { transform: translateY(90px) rotate(-4deg) scale(0.8); }
+.polaroid.p4 { transform: translateY(60px) rotate(7deg) scale(0.85); }
+.polaroid.p5 { transform: translateY(75px) rotate(-6deg) scale(0.8); }
+.polaroid.p6 { transform: translateY(85px) rotate(5deg) scale(0.85); }
+.polaroid.p7 { transform: translateY(65px) rotate(-7deg) scale(0.8); }
+.polaroid.p8 { transform: translateY(80px) rotate(4deg) scale(0.85); }
+.polaroid.p9 { transform: translateY(70px) rotate(-5deg) scale(0.8); }
+.polaroid.p10 { transform: translateY(90px) rotate(6deg) scale(0.85); }
+.polaroid.p11 { transform: translateY(75px) rotate(-4deg) scale(0.8); }
+
+
+.polaroid.show-polaroid {
+    opacity: 1 !important;
+    transform: translateY(0) scale(1) !important;
+}
